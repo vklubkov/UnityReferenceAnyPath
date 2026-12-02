@@ -16,8 +16,8 @@ namespace ReferenceAnyPath {
         public const string UserSettingsTitleKeywordId = "User Settings";
         public const string UserSettingsTitleLabel = "User Settings";
         public const string UserSettingsTitleTooltip =
-            "Settings for the current project stored in UserSettings folder. " +
-            "The UserSettings folder is usually ignored in Version Control, " +
+            "Settings for the current project stored in UserSettings folder.\n\n" +
+            "The UserSettings folder is usually ignored in version control, " +
             "so you can assume that these are local settings.";
 
 
@@ -38,8 +38,8 @@ namespace ReferenceAnyPath {
         public const string AlignContentKeywordId = "Align Foldout Content";
         public const string AlignContentLabel = "Align Foldout Content";
         public const string AlignContentTooltip =
-            "Toggles the alignment of the foldout content. When on, " +
-            "the content is aligned with the left side of the input field. " +
+            "Toggles the alignment of the foldout content.\n\nWhen on, " +
+            "the content is aligned with the left side of the input field.\n\n" +
             "Otherwise, the content takes all available horizontal space.";
 
 
@@ -121,23 +121,23 @@ namespace ReferenceAnyPath {
         public const string ProjectSettingsTitleKeywordId = "Project Settings";
         public const string ProjectSettingsTitleLabel = "Project Settings";
         public const string ProjectSettingsTitleTooltip =
-            "Settings for the current project stored in ProjectSettings. " +
-            "The ProjectSettings folder is usually added to Version Control, " +
+            "Settings for the current project stored in ProjectSettings folder.\n\n" +
+            "The ProjectSettings folder is usually added to version control, " +
             "so you can assume that these are team-shared settings.";
 
 
         public const string ExpandTildeUnixKeywordId = "Expand `~` on Linux and Mac OS";
         public const string ExpandTildeUnixLabel = "Expand `~` on Linux and Mac OS";
         public const string ExpandTildeUnixTooltip =
-            "Toggles the expansion of paths starting with `~` when parsing the user input. " +
-            "This is the native behaviour on Unix-based systems. " +
+            "Toggles the expansion of paths starting with `~` when parsing the user input.\n\n" +
+            "This is the native behaviour on Unix-based systems.\n\n" +
             "If not enabled for Windows, such paths are not portable.";
 
         public const string ExpandTildeWindowsKeywordId = "Expand `~` on Windows";
         public const string ExpandTildeWindowsLabel = "Expand `~` on Windows";
         public const string ExpandTildeWindowsTooltip =
-            "Toggles the expansion of paths starting with `~` when parsing the user input. " +
-            "This is not the native behaviour on Windows. " +
+            "Toggles the expansion of paths starting with `~` when parsing the user input.\n\n" +
+            "This is not the native behaviour on Windows.\n\n" +
             "This option is provided to make the feature portable.";
 
         public const string ExpandEnvironmentVariablesKeywordId = "Expand Environment Variables";
@@ -172,7 +172,7 @@ namespace ReferenceAnyPath {
         public const string PreferencesTitleKeywordId = "Preferences";
         public const string PreferencesTitleLabel = "Preferences";
         public const string PreferencesTitleTooltip =
-            "Settings for all projects under the current OS profile on this machine. " +
+            "Settings for all projects under the current OS profile on this machine.\n\n" +
             "You can safely assume that these are local settings.";
 
 
