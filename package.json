@@ -1,32 +1,40 @@
 {
   "name": "com.vklubkov.referenceanypath",
-  "version": "1.1.3",
-  "unity": "2021.2",
-  "unityRelease": "18f1",
+  "version": "2.0.0",
+  "unity": "6000.3",
   "displayName": "Reference Any Path",
   "description": "Reference any file or folder from Unity Inspector, whether it's inside or outside your Unity project, and then retrieve the file path in your code",
   "keywords": [
-    "Inspector",
-    "Reference",
-    "Path",
-    "File",
-    "Folder",
-    "Directory",
-    "Resource",
-    "Resources",
-    "StreamingAssets",
-    "Scene",
-    "Raw"
+    "inspector",
+    "reference",
+    "path",
+    "file",
+    "folder",
+    "directory",
+    "asset",
+    "resource",
+    "resources",
+    "streamingassets",
+    "streaming assets",
+    "streamingasset",
+    "streaming asset",
+    "streaming",
+    "scene",
+    "raw heightmap",
+    "raw",
+    "heightmap"
   ],
   "dependencies": {
-    "com.unity.nuget.newtonsoft-json": "3.2.1"
+    "com.vklubkov.fluenteditoruielements": "0.4.0",
+    "com.vklubkov.internalsreflection": "0.2.0"
   },
   "license": "MIT",
-  "licensesUrl": "https://github.com/vklubkov/UnityReferenceAnyPath/blob/main/LICENSE.md",
+  "licensesUrl": "https://github.com/vklubkov/UnityReferenceAnyPath?tab=MIT-1-ov-file",
   "changelogUrl": "https://github.com/vklubkov/UnityReferenceAnyPath/releases",
   "documentationUrl": "https://github.com/vklubkov/UnityReferenceAnyPath",
   "author": {
     "name": "Vladimir Klubkov",
+    "email": "vladimir.gamedev@gmail.com",
     "url": "https://github.com/vklubkov"
   }
 }

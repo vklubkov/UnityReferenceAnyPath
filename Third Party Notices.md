@@ -1,4 +1,4 @@
-Package was inspired by (and thus may contain some similarities to) [UnityResourceReference](https://github.com/paulhayes/UnityResourceReference) by Paul Hayes, distributed under MIT license:
+This package was originally inspired by (and thus may contain some similarities to) [UnityResourceReference](https://github.com/paulhayes/UnityResourceReference) by Paul Hayes, distributed under MIT license:
 
 ```
 The MIT License (MIT)
