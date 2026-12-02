@@ -16,7 +16,7 @@ namespace ReferenceAnyPath {
         [SerializeField] bool _expandTildeUnix = true;
         [SerializeField] bool _expandTildeWindows = true;
         [SerializeField] bool _expandEnvironmentVariables = true;
-        [SerializeField] bool _expandSymlinks = true;
+        [SerializeField] bool _expandSymlinks;
         [SerializeField] bool _reportErrorsOnBuild = true;
         #pragma warning restore CS0414
     }
